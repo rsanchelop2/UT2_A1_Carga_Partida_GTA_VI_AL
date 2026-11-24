@@ -1,0 +1,73 @@
+CARGA DE PARTIDA - concurrente
+ANTES: Carga-MAP = NEW
+ANTES: Carga-TEX = NEW
+ANTES: Carga-VEH = NEW
+ANTES: Carga-NPC = NEW
+ANTES: Carga-AUD = NEW
+ANTES: Carga-MIS = NEW
+ANTES: Carga-HUD = NEW
+ANTES: Carga-TRA = NEW
+[Carga-MAP] MAP Mapa de la ciudad - INICIO
+[Carga-MIS] MIS Datos de misiones - INICIO
+[Carga-TEX] TEX Texturas - INICIO
+[Carga-VEH] VEH Modelos de vehículos - INICIO
+[Carga-NPC] NPC Modelos de personajes - INICIO
+[Carga-AUD] AUD Audio y emisoras - INICIO
+[Carga-HUD] HUD Interfaz y minimapa - INICIO
+[Carga-TRA] TRA Datos de tráfico - INICIO
+[Carga-MIS] MIS Datos de misiones - Lectura completada - 33%
+[Carga-VEH] VEH Modelos de vehículos - Lectura completada - 33%
+[Carga-HUD] HUD Interfaz y minimapa - Lectura completada - 33%
+[Carga-AUD] AUD Audio y emisoras - Lectura completada - 33%
+[Carga-MAP] MAP Mapa de la ciudad - Lectura completada - 33%
+[Carga-TRA] TRA Datos de tráfico - Lectura completada - 33%
+[Carga-NPC] NPC Modelos de personajes - Lectura completada - 33%
+[Carga-HUD] HUD Interfaz y minimapa - Descompresión completada - 66%
+[Carga-TEX] TEX Texturas - Lectura completada - 33%
+[Carga-HUD] HUD Interfaz y minimapa - Preparación completada - 100%
+[Carga-HUD] HUD Interfaz y minimapa - FIN
+[Carga-AUD] AUD Audio y emisoras - Descompresión completada - 66%
+[Carga-MIS] MIS Datos de misiones - Descompresión completada - 66%
+[Carga-VEH] VEH Modelos de vehículos - Descompresión completada - 66%
+[Carga-AUD] AUD Audio y emisoras - Preparación completada - 100%
+[Carga-AUD] AUD Audio y emisoras - FIN
+[Carga-MAP] MAP Mapa de la ciudad - Descompresión completada - 66%
+[Carga-NPC] NPC Modelos de personajes - Descompresión completada - 66%
+[Carga-TRA] TRA Datos de tráfico - Descompresión completada - 66%
+[Carga-MIS] MIS Datos de misiones - Preparación completada - 100%
+[Carga-MIS] MIS Datos de misiones - FIN
+[Carga-VEH] VEH Modelos de vehículos - Preparación completada - 100%
+[Carga-VEH] VEH Modelos de vehículos - FIN
+[Carga-MAP] MAP Mapa de la ciudad - Preparación completada - 100%
+[Carga-MAP] MAP Mapa de la ciudad - FIN
+[Carga-TRA] TRA Datos de tráfico - Preparación completada - 100%
+[Carga-TRA] TRA Datos de tráfico - FIN
+[Carga-TEX] TEX Texturas - Descompresión completada - 66%
+[Carga-NPC] NPC Modelos de personajes - Preparación completada - 100%
+[Carga-NPC] NPC Modelos de personajes - FIN
+[Carga-TEX] TEX Texturas - Preparación completada - 100%
+[Carga-TEX] TEX Texturas - FIN
+DESPUÉS: Carga-MAP = TERMINATED
+DESPUÉS: Carga-TEX = TERMINATED
+DESPUÉS: Carga-VEH = TERMINATED
+DESPUÉS: Carga-NPC = TERMINATED
+DESPUÉS: Carga-AUD = TERMINATED
+DESPUÉS: Carga-MIS = TERMINATED
+DESPUÉS: Carga-HUD = TERMINATED
+DESPUÉS: Carga-TRA = TERMINATED
+CARGA FINALIZADA
+Tiempo real de la carga: 4.011 s
+=== INFORME FINAL ===
+MAP | Mapa de la ciudad | 100% | OK | teórico 3.000 s | real 3.003 s
+TEX | Texturas | 100% | OK | teórico 4.000 s | real 4.005 s
+VEH | Modelos de vehículos | 100% | OK | teórico 2.500 s | real 2.509 s
+NPC | Modelos de personajes | 100% | OK | teórico 3.500 s | real 3.508 s
+AUD | Audio y emisoras | 100% | OK | teórico 2.000 s | real 2.007 s
+MIS | Datos de misiones | 100% | OK | teórico 2.500 s | real 2.507 s
+HUD | Interfaz y minimapa | 100% | OK | teórico 1.500 s | real 1.505 s
+TRA | Datos de tráfico | 100% | OK | teórico 3.000 s | real 3.005 s
+RECURSOS LISTOS: 8/8
+Tiempo teórico secuencial: 22.000 s
+Tiempo teórico concurrente: 4.000 s
+Tiempo real de la carga: 4.011 s
+PARTIDA LISTA

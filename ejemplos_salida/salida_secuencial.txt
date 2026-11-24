@@ -1,0 +1,43 @@
+CARGA DE PARTIDA - secuencial
+[main] MAP Mapa de la ciudad - INICIO
+[main] MAP Mapa de la ciudad - Lectura completada - 33%
+[main] MAP Mapa de la ciudad - Descompresión completada - 66%
+[main] MAP Mapa de la ciudad - Preparación completada - 100%
+[main] MAP Mapa de la ciudad - FIN
+[main] TEX Texturas - INICIO
+[main] TEX Texturas - Lectura completada - 33%
+[main] TEX Texturas - Descompresión completada - 66%
+[main] TEX Texturas - Preparación completada - 100%
+[main] TEX Texturas - FIN
+[main] VEH Modelos de vehículos - INICIO
+[main] VEH Modelos de vehículos - Lectura completada - 33%
+[main] VEH Modelos de vehículos - Descompresión completada - 66%
+[main] VEH Modelos de vehículos - Preparación completada - 100%
+[main] VEH Modelos de vehículos - FIN
+[main] NPC Modelos de personajes - INICIO
+[main] NPC Modelos de personajes - Lectura completada - 33%
+[main] NPC Modelos de personajes - Descompresión completada - 66%
+[main] NPC Modelos de personajes - Preparación completada - 100%
+[main] NPC Modelos de personajes - FIN
+[main] AUD Audio y emisoras - INICIO
+[main] AUD Audio y emisoras - Lectura completada - 33%
+[main] AUD Audio y emisoras - Descompresión completada - 66%
+[main] AUD Audio y emisoras - Preparación completada - 100%
+[main] AUD Audio y emisoras - FIN
+[main] MIS Datos de misiones - INICIO
+[main] MIS Datos de misiones - Lectura completada - 33%
+[main] MIS Datos de misiones - Descompresión completada - 66%
+[main] MIS Datos de misiones - Preparación completada - 100%
+[main] MIS Datos de misiones - FIN
+[main] HUD Interfaz y minimapa - INICIO
+[main] HUD Interfaz y minimapa - Lectura completada - 33%
+[main] HUD Interfaz y minimapa - Descompresión completada - 66%
+[main] HUD Interfaz y minimapa - Preparación completada - 100%
+[main] HUD Interfaz y minimapa - FIN
+[main] TRA Datos de tráfico - INICIO
+[main] TRA Datos de tráfico - Lectura completada - 33%
+[main] TRA Datos de tráfico - Descompresión completada - 66%
+[main] TRA Datos de tráfico - Preparación completada - 100%
+[main] TRA Datos de tráfico - FIN
+CARGA FINALIZADA
+Tiempo real de la carga: 22.042 s
