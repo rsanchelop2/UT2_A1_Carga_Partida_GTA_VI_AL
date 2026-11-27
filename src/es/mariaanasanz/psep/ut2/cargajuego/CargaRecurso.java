@@ -43,7 +43,13 @@ public class CargaRecurso implements Runnable {
             // Simular cada etapa con sleep, actualizar progreso y registrar su fin.
             // Al acabar TODAS, marcar completada y registrar FIN.
             // Sustituir la pausa provisional que mantiene compilable la base.
-            Thread.sleep(0L);
+            for (int i = 0; i < etapas.length; i++) {
+                Thread.sleep(duracionesMs[i]);
+                progreso = (i + 1) * 100 / etapas.length;
+                registrar(etapas[i] + "( " + progreso + ") %");
+            }
+            completada = true;
+            registrar("FIN");
         } catch (InterruptedException e) {
             // Tratamiento proporcionado: se estudiará más adelante.
             Thread.currentThread().interrupt();
